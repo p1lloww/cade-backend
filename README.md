@@ -52,6 +52,8 @@ Turma: Bacharelado em Engenharia de Software (BES), Programação Orientada a Ob
 
 ## Como executar
 
+> No Windows com WSL2? Há um passo a passo completo (back-end + front-end, com scripts) em [docs/GUIA-EXECUCAO-WSL.md](docs/GUIA-EXECUCAO-WSL.md).
+
 ### Tudo pelo Docker
 
 ```bash
